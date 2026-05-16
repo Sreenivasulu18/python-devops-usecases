@@ -1,0 +1,13 @@
+1. virtual environment
+    - Create: python -m venv github_api
+    - Activate: source github_api/Scripts/activate 
+2. Libraries
+3. how to install Libraries 
+    - pip install requests (single package)
+    - pip install -r requirements.txt 
+    - pip list
+4. how to store secret values and prevent pushing it to git 
+pagination: If you have lot of data in the database, we would like to fetch them in batches with a certain batch size
+
+1. Fetch logs from cloudwatch and store them to a file 
+2. Deploy python script to AWS lambda to start as well stop instances 

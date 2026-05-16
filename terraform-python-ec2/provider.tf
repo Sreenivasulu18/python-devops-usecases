@@ -1,0 +1,22 @@
+terraform {
+  required_providers {
+    aws = {
+      source = "hashicorp/aws"
+      version = "6.19.0"
+    }
+  }
+
+  backend "s3" {
+    bucket = "remote-state-96s-123-dev"
+    key    = "python-ec2"
+    region = "us-east-1"
+    # dynamodb_table = "terraform_lock"
+    use_lockfile = true
+    encrypt = true
+  }
+
+}
+
+provider "aws" {
+    region = "us-east-1"
+}
